@@ -2,6 +2,14 @@
 
 Detalhes das atualizações liberadas da ferramenta.
 
+### Versão 4.33.6008
+
+18/12/2026
+
+- MELHORIA: novo leiaute para impressão da DANFE, de acordo com a norma NT 2026.010
+- MELHORIA: inclui NFS no card de XML cancelado e inclui natureza da operação nos relatórios
+- MELHORIA: Confronto de impostos passa a considerar o CBS e IBS
+
 ### Versão 4.33.6007
 
 27/11/2026
