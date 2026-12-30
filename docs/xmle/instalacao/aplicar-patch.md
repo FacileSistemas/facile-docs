@@ -9,4 +9,6 @@ Caso não possua o patch atualizado da ferramenta, baixe em:
 
 Basta seguir o manual oficial do ERP:
 
-[Automação Fiscal - Configuração - Configurando e aplicando pacotes pelo VSCODE &ndash; Central de Atendimento TOTVS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360054191294-Automa%C3%A7%C3%A3o-Fiscal-Configura%C3%A7%C3%A3o-Configurando-e-aplicando-pacotes-pelo-VSCODE)
+[Automação Fiscal - Configuração - Configurando e aplicando pacotes pelo VSCODE &ndash; Central de Atendimento TOTVS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/56857265086739-Cross-Segmentos-TOTVS-Backoffice-Linha-RM-Doc-Eletr%C3%B4nicos-Como-configurar-e-aplicar-o-pacote-de-atualiza%C3%A7%C3%A3o-do-TSS-via-VSCODE)
+<!-- [Automação Fiscal - Configuração - Configurando e aplicando pacotes pelo VSCODE &ndash; Central de Atendimento TOTVS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360054191294-Automa%C3%A7%C3%A3o-Fiscal-Configura%C3%A7%C3%A3o-Configurando-e-aplicando-pacotes-pelo-VSCODE) -->
+
